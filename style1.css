@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background: orange;
+    color: white;
+    margin: 0;
+    padding: 0;
+  }
+  h2 {
+    text-align: center;
+    margin: 20px 0;
+  }
+  .formquti {
+    background: white;
+    color: black;
+    width: 300px;
+    margin:auto;
+    padding: 30px;
+    border-radius: 20px;
+  }
+  .formquti h3 {
+    text-align: center;
+  }
+  .formquti label {
+    display: flex;
+    margin: 8px 5px;
+    font-weight: bold;
+  }
+  .formquti input[type="text"],
+  .formquti input[type="number"],
+  .formquti input[type="email"],
+  .formquti select {
+    width: 90%;
+    padding: 5px;
+    margin-bottom: 20px;
+    border: 1px solid grey;
+    border-radius: 5px;
+  }
+  .formquti input {
+    margin-right: 5px;
+  }
+   button {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    background: peru;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  table {
+    width: 100%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: green;
+    color: aqua
+  }
+  table th, table td {
+    border: 2px solid red;
+    padding: 20 px;
+    text-align: center;
+  }
+  table th {
+    background: white;
+  }
+  .delete-botton {
+    background: gold;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  

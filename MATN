@@ -1,0 +1,7 @@
+Specificity → qoidalar kuchini aniqlaydi.
+
+Inheritance → ota elementdagi style’larni meros qilib beradi.
+
+Combinators → selectorlarni bog‘lab ishlatadi.
+
+Class/ID → elementlarga nom berib, turlicha style qo‘llash imkonini beradi.

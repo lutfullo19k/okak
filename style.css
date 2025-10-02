@@ -1,0 +1,30 @@
+h2{
+    color: red;
+}
+
+form{
+    display: flex;
+    margin: 5px;
+}
+section p{
+    display: flex;
+    font: size 35px;
+    background-color: blue;
+    color: white;
+    
+}
+section{
+display: flex;
+}
+
+body{
+    background-color: bisque;
+}
+form{
+    border: none;
+
+}
+.btn :hover{
+    background-color: blue;
+}
+

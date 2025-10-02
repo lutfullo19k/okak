@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cards-container{
+    width: 90%;
+    height: 650px;
+    margin: 35px auto;
+    background-color: antiquewhite;
+    border-radius: 15px;
+}
+.cards{
+display: flex;
+gap: 20px;
+justify-content: center;
+align-items: center;
+padding: 80px 30px
+}
+.card img{
+    max-width: 235px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+}
+h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.card{
+    width: 24%;
+    height: 500px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    
+    display: flex;
+    flex-direction:column;
+    align-items: flex-start;
+    padding-left: 25px;
+    padding-top: 25px;
+}
+button{
+    border: none;
+    background-color: dodgerblue;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 4px;
+    transition: all 500ms ease;
+    
+}
+button:hover{
+    cursor: pointer;
+    background-color: purple;
+    transform: scale(1.1);
+    box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px;
+}
